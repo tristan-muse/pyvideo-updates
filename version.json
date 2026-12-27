@@ -1,10 +1,13 @@
 {
-  "version": "1.1.6",
-  "min_base": "1.1.6",
-  "package_url": "",
-  "sha256": "",
-  "signature": "",
-  "size": 0,
-  "notes_app": [],
+  "version": "1.2.3",
+  "min_base": "1.2.0",
+  "package_url": "https://raw.githubusercontent.com/tristan-muse/pyvideo-updates/main/pyvideo_update_1.2.3.zip",
+  "sha256": "b91972401ab3985b3dad44f97f95e4d5c4a9d2c7e031b78901362a343c26883d",
+  "signature": "pLLXi+LUor19mtWEl0HERJVBARoWjEwaKJwT/XWDD1cV3VgJkZiPGbH7wLh6UDjkZr2sGB/DVI7ylFGIrxlU8Z3JrhcswV+YhjMu23pb6T10yQ33eQZTkkY5dEkNoVlsUpef2pj7H4e/d+P267T/5OsGAzGwMWWOH1/pHAtGNm3effYG8ZdDSBF3phhw3taUqIyHfpzo9aVW9TKIirGh/UuB0tMh51apIdp4BHOeT2TI9Id267zj9bQmEidnyI1R66leGoGbl0OteETMRYwtAaJEEk6qS8T53n+oeguHP7OUP4gKg0bMmtKWQZiNVRaCRFVydL13ePNEeEqPr7N0LQ==",
+  "size": 234846,
+  "notes_app": [
+    "手动发布同步后，发布按钮下方直接出现 sync.json 与同步包两个下载按钮，刷新页面也在",
+    "下载任务页恢复一键暂停 / 一键继续按钮"
+  ],
   "notes_sites": []
 }
