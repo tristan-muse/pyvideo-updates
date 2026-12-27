@@ -1,13 +1,1 @@
-{
-  "version": "1.2.3",
-  "min_base": "1.2.0",
-  "package_url": "https://raw.githubusercontent.com/tristan-muse/pyvideo-updates/main/pyvideo_update_1.2.3.zip",
-  "sha256": "b91972401ab3985b3dad44f97f95e4d5c4a9d2c7e031b78901362a343c26883d",
-  "signature": "pLLXi+LUor19mtWEl0HERJVBARoWjEwaKJwT/XWDD1cV3VgJkZiPGbH7wLh6UDjkZr2sGB/DVI7ylFGIrxlU8Z3JrhcswV+YhjMu23pb6T10yQ33eQZTkkY5dEkNoVlsUpef2pj7H4e/d+P267T/5OsGAzGwMWWOH1/pHAtGNm3effYG8ZdDSBF3phhw3taUqIyHfpzo9aVW9TKIirGh/UuB0tMh51apIdp4BHOeT2TI9Id267zj9bQmEidnyI1R66leGoGbl0OteETMRYwtAaJEEk6qS8T53n+oeguHP7OUP4gKg0bMmtKWQZiNVRaCRFVydL13ePNEeEqPr7N0LQ==",
-  "size": 234846,
-  "notes_app": [
-    "手动发布同步后，发布按钮下方直接出现 sync.json 与同步包两个下载按钮，刷新页面也在",
-    "下载任务页恢复一键暂停 / 一键继续按钮"
-  ],
-  "notes_sites": []
-}
+{"version":"1.2.5","min_base":"1.2.4","package_url":"https://raw.githubusercontent.com/tristan-muse/pyvideo-updates/main/pyvideo_update_1.2.5.zip","sha256":"916f1f49d356308224cf6fbcc4230c8481b0a1df42ae8fa440232c3fc5881010","signature":"Uck+tKGPbMYHW65QiP3R0Bh4Kw/vAn5teP46hUl5xcbjxHEdwWkJmACvyvwS+i3ue5B/XZpsjPT0IgSrhegJWuc3rOlFeBmVmX7RcDCXGKYI9cYxU6dbed6r8rtMNjNzOedduslnOZOnSIq1yNmdotx8XNTzBiW/NV6altdidz7wg6TH/75jNojKqO0YCzyFfHOusDE+EABjCIymw5H2+vyhFPuWk8bg067yMu+4hvdJzahCXx05/2EKB/59QMrRm7cBFJ0O/Rr8qpOblPcESnCbE2DK6pKWGwG6rNiNcpN9rs99jplRI3wJ0b4Jc7gZh/c+i5NMknDY17KQl6wa1A==","size":235884,"notes_app":["去掉站源列表私藏标签，共享开关和默认不共享逻辑不变","二级站源页精简：去掉上传、远程链接、已安装文件，只剩站源同步和软件更新","远程更新单进程模型验证版：从 1.2.4 直接远程更新，失败自动回滚"],"notes_sites":[]}
