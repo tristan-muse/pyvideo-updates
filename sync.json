@@ -1,7 +1,7 @@
 {
-  "sync_version": 0,
-  "pack_url": "",
-  "sha256": "",
-  "signature": "",
-  "sites": []
+  "sync_version": 1,
+  "pack_url": "https://raw.githubusercontent.com/tristan-muse/pyvideo-updates/main/sync_pack_v1.bin",
+  "sha256": "8906dde9f00427bf105947d44170ee7aea3c868afcf6284deefc1155ac1c0599",
+  "signature": "q28gaA0F4FApaAUmyoukywcIAEi73AOo4QSUfDXLtQAjA7hVLberyeEo+q1d0HtpMYqYv30W8N+CB7r1zrLEZZeNBOdAGPxHDmNWPnMKztO3K4/242MR8WbnXus0IDwtIKorUIco0VvlziRcYEXDmNbGpVs77rl5gmG2RkpXpTrDBO9Lvdx5HQQCSx3IXoZQ4bL2yzj19EJPi1lGSwA8+EOjH2Q+YBEKPHf2zdzCdeT9Ew5rwul9laLuV5KPFN/J57TfWHJutW0O/tNE1PDsq8dcnT534+JqMh6WRVskdGaeYy+mii1YxHG5U6PGLZ/E5k5a9adZWnYEgX3S+ZNZ0g==",
+  "sites": ["4K河豚","4K玄藏","4K瓜皮","七星短剧","云狐影视","人人视频","华数蓝光","懂帝AI","星雅短剧","瓜子影视","盒马短剧","红果短剧","茶杯狐影视","茶杯狐视频","荐片推荐","菊汁影视","果子4K","酷仔4K","丽丽4K","琦琦4K","腾云4K","黄果短剧"]
 }
