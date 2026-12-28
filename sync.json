@@ -1,8 +1,8 @@
 {
-  "sync_version": 6,
-  "pack_url": "https://cdn.jsdelivr.net/gh/tristan-muse/pyvideo-updates@main/sync_pack_v6.bin",
-  "sha256": "b14eddf354bc3a9bcc254f95a9b6822ab06544efaaa8fe4a7df6c6d2b9820f9c",
-  "signature": "QfbFwyxbSbjpkxpiWLuzJ1PpcGU8e6eXGhfe8AE8iBUsj4gzeqgCD8XwWlJ/BWgdH+qqn9vQ0TuicdI1X1lTZgR8Qyo+sS4sFfZtZtFl9i2avioWC4i+zKlSbatpAZfa2p1sLXOKtD+urvI/DqduNhiapkB58p9iQwxiYDfFGNTHBZmd9B8r3cgfgKJdCk8tkt4HPSibSDXg1QlrwOTiXxlTg0eHEaVxQeSaaLfZfw6C3Q/wig7L2BDeFB29YoiuaP5daPLLXNh2negGk30hASB5t9nJq/Yfc2zeNqgOYXHpUlUNS1GB+0/IJqip03aivoANgVngrHMxEZgjZ1pznw==",
+  "sync_version": 7,
+  "pack_url": "https://cdn.jsdelivr.net/gh/tristan-muse/pyvideo-updates@main/sync_pack_v7.bin",
+  "sha256": "d797e77c24ae4e21a677aba7115b5e06edffc34c6aa00424acc78597b77a5232",
+  "signature": "jlyPX+Zy6/rXdMoYAsRccCbs55MIgk4Q29gg5xC5MTYr5ijcTJCccIxLNEzkSTw0HpL+stCk86r+2KVcylVnuuFnoeHiw3G/oAGRMrTL/oeWRYVhsVdq68S4lXxFAc/SJ7Cu76sZLhvpC/kGiguXY358nXb2pHIVNzA25lDkdgNITZS+17adotgS8fC1Y3ZZRsAchhMkyb9slDh5XZQxOZzEOtv6y9dCDwVdD5rWVCEF0WzGLlCOBGhI+er/EwYzOY3Qbv7Jpd5wBgA2qakVWVRQ+zF9SJi04AERwY6X1YgVzbvbItpBbuJEPOOEdUE4bK0yVmawIwoTpQfEN/91DA==",
   "sites": [
     "4K河豚",
     "4K玄藏",
@@ -59,6 +59,8 @@
     "5x5x影院",
     "cosxive",
     "蜗牛4K",
-    "看剧AI"
+    "看剧AI",
+    "xsys5",
+    "tsmm"
   ]
 }
