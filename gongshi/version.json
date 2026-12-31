@@ -1,1 +1,1 @@
-{"versionCode":35,"versionName":"1.3.14","apk_b64":"gongshi_v1.3.14.apk.b64","md5":"e3c766c03d2f106723d92a5f4c35bb43","size":83321,"notes":"更新弹窗新样式：版本号、更新内容、下载进度都在弹窗里；稍后再说下次打开再提醒"}
+{"versionCode":36,"versionName":"1.3.15","apk_b64":"gongshi_v1.3.15.apk.b64","md5":"3f648782a85073c645a5347707894c2e","size":83321,"notes":"查更新加防缓存参数；以后新版发布后立刻能查到，不用等5分钟"}
