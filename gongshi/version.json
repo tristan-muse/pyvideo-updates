@@ -1,1 +1,1 @@
-{"versionCode":48,"versionName":"1.3.27","apk_b64":"gongshi_latest.apk.b64","md5":"8d664b29f3b693e40e4be5e8ba099b47","size":87417,"notes":"滑动收尾：移除诊断与刷新率投票回退干净配置"}
+{"versionCode":49,"versionName":"1.3.28","apk_b64":"gongshi_latest.apk.b64","md5":"0568b0206295d799f68969b7f49f2047","size":87417,"notes":"修小部件周期任务自激循环，主界面滑动恢复"}
