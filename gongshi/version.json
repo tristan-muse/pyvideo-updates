@@ -1,1 +1,1 @@
-{"versionCode":41,"versionName":"1.3.20","apk_b64":"gongshi_latest.apk.b64","md5":"fbe3480a43d8269e92627a73ea7d2655","size":83321,"notes":"主界面滑动优化：日历格复用、无变化不重建"}
+{"versionCode":42,"versionName":"1.3.21","apk_b64":"gongshi_latest.apk.b64","md5":"c3cb6d16b3adf95e6c7fe914276ce9bb","size":87417,"notes":"主界面滑动深度优化：月历单画布绘制、卡片硬件层缓存"}
