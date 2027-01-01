@@ -1,1 +1,1 @@
-{"versionCode":42,"versionName":"1.3.21","apk_b64":"gongshi_latest.apk.b64","md5":"c3cb6d16b3adf95e6c7fe914276ce9bb","size":87417,"notes":"主界面滑动深度优化：月历单画布绘制、卡片硬件层缓存"}
+{"versionCode":43,"versionName":"1.3.22","apk_b64":"gongshi_latest.apk.b64","md5":"8b528d039ca87aca48490e0eccda3407","size":87417,"notes":"滑动第三轮优化：申请高刷、去大纹理缓存；设置底部可开帧率诊断"}
