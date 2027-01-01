@@ -1,1 +1,1 @@
-{"versionCode":43,"versionName":"1.3.22","apk_b64":"gongshi_latest.apk.b64","md5":"8b528d039ca87aca48490e0eccda3407","size":87417,"notes":"滑动第三轮优化：申请高刷、去大纹理缓存；设置底部可开帧率诊断"}
+{"versionCode":44,"versionName":"1.3.23","apk_b64":"gongshi_latest.apk.b64","md5":"11d923ad0c047cbc224507f1017478ee","size":87417,"notes":"回退高刷申请（疑似与MIUI显示模式冲突致3-6fps）；诊断加刷新/绘制/布局计数"}
